@@ -15,8 +15,8 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/workspace-dark.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/workspace-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/workspace-dark.gif">
-  <img width="100%" alt="Animated pixel-art workspace overlooking Dubai, with Earth rotating in a model of the solar system" src="./assets/workspace-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/workspace-dark-loop.gif">
+  <img width="100%" alt="Animated pixel-art workspace overlooking Dubai, with Earth rotating in a model of the solar system" src="./assets/workspace-light-loop.gif">
 </picture>
 </p>
 
