@@ -1,16 +1,3 @@
-<h1 align="center">Hi, I’m Mohamed Nihaal.</h1>
-
-<p align="center">I like building web and mobile apps that make everyday tasks easier, from keeping track of shared expenses to helping teachers take attendance. At CAMB.AI, I build backend services and lead QA.</p>
-
-<p align="center"><a href="https://nihaalnz.dev"><strong>See what I’m building at nihaalnz.dev →</strong></a></p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-nihaal/" title="Connect on LinkedIn"><img src="./assets/contact-linkedin.svg" width="32" height="32" alt="Connect on LinkedIn"></a>&ensp;
-  <a href="mailto:nihaalnz@gmail.com" title="Send me an email"><img src="./assets/contact-email.svg" width="32" height="32" alt="Send me an email"></a>
-</p>
-
-<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=nihaalnza&amp;style=flat&amp;label=Profile+Visits&amp;color=brightgreen"></p>
-
 <p align="center">
 <picture>
 
@@ -19,6 +6,21 @@
   <img width="100%" alt="Animated pixel-art workspace overlooking Dubai, with Earth rotating in a model of the solar system" src="./assets/workspace-light-motion.gif">
 </picture>
 </p>
+
+<h1 align="center">Hi, I’m Mohamed Nihaal.</h1>
+
+<p align="center">I like building web and mobile apps that make everyday tasks easier, from keeping track of shared expenses to helping teachers take attendance. At CAMB.AI, I build backend services and lead QA.</p>
+
+<p align="center"><a href="https://nihaalnz.dev"><strong>Take a peek at what I’m building →</strong></a></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-nihaal/" title="Connect on LinkedIn"><img src="./assets/contact-linkedin.svg" width="32" height="32" alt="Connect on LinkedIn"></a>&ensp;
+  <a href="mailto:nihaalnz@gmail.com" title="Send me an email"><img src="./assets/contact-email.svg" width="32" height="32" alt="Send me an email"></a>
+</p>
+
+<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=nihaalnza&amp;style=flat&amp;label=Profile+Visits&amp;color=brightgreen"></p>
+
+
 
 <h2 align="center">Skills</h2>
 
