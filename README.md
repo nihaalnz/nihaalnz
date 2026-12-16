@@ -2,7 +2,12 @@
 
 <p align="center">I like building web and mobile apps that make everyday tasks easier, from keeping track of shared expenses to helping teachers take attendance. At CAMB.AI, I build backend services and lead QA.</p>
 
-<p align="center"><a href="https://nihaalnz.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/mohamed-nihaal/">LinkedIn</a> · <a href="mailto:nihaalnz@gmail.com">Email</a></p>
+<p align="center"><a href="https://nihaalnz.dev"><strong>See what I’m building at nihaalnz.dev →</strong></a></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-nihaal/" title="Connect on LinkedIn"><img src="./assets/contact-linkedin.svg" width="32" height="32" alt="Connect on LinkedIn"></a>&ensp;
+  <a href="mailto:nihaalnz@gmail.com" title="Send me an email"><img src="./assets/contact-email.svg" width="32" height="32" alt="Send me an email"></a>
+</p>
 
 <p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=nihaalnza&amp;style=flat&amp;label=Profile+Visits&amp;color=brightgreen"></p>
 
