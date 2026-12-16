@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://nihaalnz.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/mohamed-nihaal/">LinkedIn</a> · <a href="mailto:nihaalnz@gmail.com">Email</a></p>
 
-<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=nihaalnz&amp;label=Profile%20views&amp;color=8d421e&amp;style=flat"></p>
+<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=nihaalnza&amp;style=flat&amp;label=Profile+Visits&amp;color=brightgreen"></p>
 
 <p align="center">
 <picture>
