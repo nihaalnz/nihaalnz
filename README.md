@@ -17,70 +17,73 @@
 
 <h2 align="center">Skills</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top"><strong>Web &amp; design</strong><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=react&amp;theme=light"></picture>&ensp;
+<h3>Web &amp; design</h3>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=react&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=ts&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=js&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=nextjs&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=tailwind&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=figma&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redux&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=redux&amp;theme=light"></picture><br>
-<code>React</code> <code>TypeScript</code> <code>JavaScript</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>Figma</code> <code>Redux</code>
-</td>
-<td width="50%" valign="top"><strong>Mobile</strong><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=react&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redux&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=redux&amp;theme=light"></picture></p>
+
+<p><code>React</code> · <code>TypeScript</code> · <code>JavaScript</code> · <code>Next.js</code> · <code>Tailwind CSS</code> · <code>Figma</code> · <code>Redux</code></p>
+
+<h3>Mobile</h3>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=react&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=flutter&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=androidstudio&amp;theme=light"></picture><br>
-<code>React Native</code> <code>Flutter</code> <code>Android Studio</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong>Backend &amp; integrations</strong><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=py&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=androidstudio&amp;theme=light"></picture></p>
+
+<p><code>React Native</code> · <code>Flutter</code> · <code>Android Studio</code></p>
+
+<h3>Backend &amp; integrations</h3>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=py&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=php&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=laravel&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=django&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=flask&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=fastapi&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=opencv&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rabbitmq&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=rabbitmq&amp;theme=light"></picture><br>
-<code>Python</code> <code>PHP</code> <code>Laravel</code> <code>Django</code> <code>Flask</code> <code>FastAPI</code> <code>OpenCV</code> <code>RabbitMQ</code>
-</td>
-<td width="50%" valign="top"><strong>Data</strong><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=postgres&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rabbitmq&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=rabbitmq&amp;theme=light"></picture></p>
+
+<p><code>Python</code> · <code>PHP</code> · <code>Laravel</code> · <code>Django</code> · <code>Flask</code> · <code>FastAPI</code> · <code>OpenCV</code> · <code>RabbitMQ</code></p>
+
+<h3>Data</h3>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=postgres&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=mysql&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=redis&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=supabase&amp;theme=light"></picture><br>
-<code>PostgreSQL</code> <code>MySQL</code> <code>Redis</code> <code>Supabase</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong>Platform &amp; delivery</strong><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=git&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=supabase&amp;theme=light"></picture></p>
+
+<p><code>PostgreSQL</code> · <code>MySQL</code> · <code>Redis</code> · <code>Supabase</code></p>
+
+<h3>Platform &amp; delivery</h3>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=git&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=docker&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=kubernetes&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=cloudflare&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=vercel&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=gcp&amp;theme=light"></picture><br>
-<code>Git</code> <code>Docker</code> <code>Kubernetes</code> <code>Cloudflare</code> <code>Vercel</code> <code>Google Cloud</code>
-</td>
-<td width="50%" valign="top"><strong>Developer tools &amp; quality</strong><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=vscode&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=gcp&amp;theme=light"></picture></p>
+
+<p><code>Git</code> · <code>Docker</code> · <code>Kubernetes</code> · <code>Cloudflare</code> · <code>Vercel</code> · <code>Google Cloud</code></p>
+
+<h3>Developer tools &amp; quality</h3>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=vscode&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bash&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=bash&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pnpm&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=pnpm&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=stackoverflow&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=stackoverflow&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=arduino&amp;theme=light"></picture><br>
-<code>VS Code</code> <code>Bash</code> <code>Playwright</code> <code>pnpm</code> <code>Sentry</code> <code>Stack Overflow</code> <code>Arduino</code>
-</td>
-</tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=arduino&amp;theme=light"></picture></p>
+
+<p><code>VS Code</code> · <code>Bash</code> · <code>Playwright</code> · <code>pnpm</code> · <code>Sentry</code> · <code>Stack Overflow</code> · <code>Arduino</code></p>
 
 <h2 align="center">GitHub activity</h2>
 
 <p align="center"><img width="480" src="./assets/metrics-calendar.svg" alt="Full-year isometric calendar of public GitHub contributions"></p>
 
-<p align="center"><img width="480" src="./assets/activity-weekdays.svg" alt="Snapshot of public GitHub contributions by weekday"></p>
+<p align="center"><img width="480" src="./assets/activity-weekdays-green.svg" alt="Snapshot of public GitHub contributions by weekday"></p>
 
 <p align="center"><sub><a href="https://github.com/nihaalnz#contributions">Current activity</a> · <a href="https://github.com/lowlighter/metrics">Metrics</a></sub></p>
