@@ -79,8 +79,8 @@
 
 <h2 align="center">GitHub activity</h2>
 
-<p align="center"><img width="864" src="./assets/metrics-calendar.svg" alt="Isometric calendar of public GitHub contributions over the past half year"></p>
+<p align="center"><img width="480" src="./assets/metrics-calendar.svg" alt="Full-year isometric calendar of public GitHub contributions"></p>
 
-<p align="center"><img width="864" src="./assets/metrics-habits.svg" alt="GitHub activity charts showing when I contribute"></p>
+<p align="center"><img width="480" src="./assets/activity-weekdays.svg" alt="Snapshot of public GitHub contributions by weekday"></p>
 
 <p align="center"><sub><a href="https://github.com/nihaalnz#contributions">Current activity</a> · <a href="https://github.com/lowlighter/metrics">Metrics</a></sub></p>
