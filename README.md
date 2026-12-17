@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-<h1 align="center">Hi, I’m Mohamed Nihaal.</h1>
+<h1 align="center">Hi, I’m Mohamed Nihaal👋</h1>
 
 <p align="center">I like building web and mobile apps that make everyday tasks easier, from keeping track of shared expenses to helping teachers take attendance. At CAMB.AI, I build backend services and lead QA.</p>
 
