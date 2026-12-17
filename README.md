@@ -24,7 +24,20 @@
 
 <h2 align="center">Skills</h2>
 
-<h3>Web &amp; design</h3>
+<h3>Backend &amp; Integrations</h3>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=py&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=php&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=laravel&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=django&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=flask&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=fastapi&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=opencv&amp;theme=light"></picture>&ensp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rabbitmq&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=rabbitmq&amp;theme=light"></picture></p>
+
+<p><code>Python</code> · <code>PHP</code> · <code>Laravel</code> · <code>Django</code> · <code>Flask</code> · <code>FastAPI</code> · <code>OpenCV</code> · <code>RabbitMQ</code></p>
+
+<h3>Web &amp; Design</h3>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=react&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=ts&amp;theme=light"></picture>&ensp;
@@ -43,19 +56,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=androidstudio&amp;theme=light"></picture></p>
 
 <p><code>React Native</code> · <code>Flutter</code> · <code>Android Studio</code></p>
-
-<h3>Backend &amp; integrations</h3>
-
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=py&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=php&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=laravel&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=django&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=flask&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=fastapi&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=opencv&amp;theme=light"></picture>&ensp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rabbitmq&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=rabbitmq&amp;theme=light"></picture></p>
-
-<p><code>Python</code> · <code>PHP</code> · <code>Laravel</code> · <code>Django</code> · <code>Flask</code> · <code>FastAPI</code> · <code>OpenCV</code> · <code>RabbitMQ</code></p>
 
 <h3>Data</h3>
 
