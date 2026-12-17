@@ -66,7 +66,7 @@
 
 <p><code>PostgreSQL</code> · <code>MySQL</code> · <code>Redis</code> · <code>Supabase</code></p>
 
-<h3>Platform &amp; delivery</h3>
+<h3>Platform &amp; Delivery</h3>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=git&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=docker&amp;theme=light"></picture>&ensp;
@@ -77,7 +77,7 @@
 
 <p><code>Git</code> · <code>Docker</code> · <code>Kubernetes</code> · <code>Cloudflare</code> · <code>Vercel</code> · <code>Google Cloud</code></p>
 
-<h3>Developer tools &amp; quality</h3>
+<h3>Developer Tools &amp; Quality</h3>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=vscode&amp;theme=light"></picture>&ensp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bash&amp;theme=dark"><img width="32" height="32" alt="" src="https://skillicons.dev/icons?i=bash&amp;theme=light"></picture>&ensp;
