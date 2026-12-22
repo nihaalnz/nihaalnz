@@ -1,10 +1,10 @@
 <p align="center">
 <picture>
 
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nihaalnz/nihaalnz/main/assets/workspace-dark.png?v=9d7742ba0d90">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/nihaalnz/nihaalnz/main/assets/workspace-light.png?v=4600e9c35c6f">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nihaalnz/nihaalnz/main/assets/workspace-dark-crisp.gif?v=97caeeb87571">
-  <img width="100%" alt="Mohamed wearing headphones at his pixel-art desk overlooking Dubai, with a model of the solar system on the shelf" src="https://raw.githubusercontent.com/nihaalnz/nihaalnz/main/assets/workspace-light-crisp.gif?v=f240f0b76c48">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nihaalnz/nihaalnz/ccabb49116605411a3652074a7e502683f737e37/assets/workspace-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/nihaalnz/nihaalnz/ccabb49116605411a3652074a7e502683f737e37/assets/workspace-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nihaalnz/nihaalnz/ccabb49116605411a3652074a7e502683f737e37/assets/workspace-dark-crisp.gif">
+  <img width="100%" alt="Mohamed wearing headphones at his pixel-art desk overlooking Dubai, with a model of the solar system on the shelf" src="https://raw.githubusercontent.com/nihaalnz/nihaalnz/ccabb49116605411a3652074a7e502683f737e37/assets/workspace-light-crisp.gif">
 </picture>
 </p>
 
